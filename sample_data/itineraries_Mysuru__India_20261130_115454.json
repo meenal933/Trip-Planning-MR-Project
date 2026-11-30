@@ -1,0 +1,847 @@
+{
+  "request": "Plan a 1 day trip to mysuru from bangalore I want to visit the mysore at 9 am in morning and spend atleast 3 hrs there. After that  I want to reach the mysore zoo at  11 am .",
+  "locations": {
+    "source": "Bangalore, India",
+    "destination": "Mysuru, India",
+    "named_places": [
+      "Mysore Zoo"
+    ],
+    "method": "llm"
+  },
+  "context": {
+    "provider": "geoapify",
+    "source": "Bangalore, India",
+    "destination": "Mysuru, India",
+    "travel": {
+      "provider": "geoapify",
+      "source": {
+        "query": "Bangalore, India",
+        "name": "Bengaluru, KA, India",
+        "lat": 12.9767936,
+        "lon": 77.590082,
+        "country_code": "in",
+        "result_type": "city"
+      },
+      "destination": {
+        "query": "Mysuru, India",
+        "name": "Mysuru, KA, India",
+        "lat": 12.3051828,
+        "lon": 76.6553609,
+        "country_code": "in",
+        "result_type": "city"
+      },
+      "straight_line_km": 125.9,
+      "options": [
+        {
+          "mode": "drive",
+          "label": "car / taxi",
+          "distance_km": 141.8,
+          "duration_minutes": 98,
+          "source": "geoapify"
+        }
+      ],
+      "recommended": {
+        "mode": "drive",
+        "label": "car / taxi",
+        "distance_km": 141.8,
+        "duration_minutes": 98,
+        "source": "geoapify"
+      },
+      "unavailable_modes": [
+        {
+          "mode": "transit",
+          "reason": "Geoapify HTTP 400: {\"statusCode\":400,\"error\":\"Bad Request\",\"message\":\"Cannot reach destination - too far from a transit stop\"}"
+        }
+      ]
+    },
+    "destination_location": {
+      "query": "Mysuru, India",
+      "name": "Mysuru, KA, India",
+      "lat": 12.3051828,
+      "lon": 76.6553609,
+      "country_code": "in",
+      "result_type": "city"
+    },
+    "places": [
+      {
+        "name": "Mysore Palace",
+        "category": "tourism.sights",
+        "address": "Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3052197,
+        "lon": 76.6553846,
+        "distance_from_center_km": 0.0,
+        "website": "http://www.mysorepalace.gov.in/"
+      },
+      {
+        "name": "Narasimharaja Wodeyar",
+        "category": "tourism.sights",
+        "address": "New Statue Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3082788,
+        "lon": 76.6558257,
+        "distance_from_center_km": 0.3
+      },
+      {
+        "name": "Krishnaraja Wodeyar",
+        "category": "tourism.sights",
+        "address": "Krishna Rajendra Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3087837,
+        "lon": 76.6530657,
+        "distance_from_center_km": 0.5
+      },
+      {
+        "name": "North Gate Palace View",
+        "category": "tourism.attraction",
+        "address": "New Statue Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3073526,
+        "lon": 76.6557224,
+        "distance_from_center_km": 0.2
+      },
+      {
+        "name": "KPC Glass House",
+        "category": "tourism.attraction",
+        "address": "Vinoba Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.310159,
+        "lon": 76.6480638,
+        "distance_from_center_km": 1.0
+      },
+      {
+        "name": "The Largest Tyre of India",
+        "category": "tourism.attraction",
+        "address": "Sayyaji Rao Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3132167,
+        "lon": 76.6518592,
+        "distance_from_center_km": 1.0
+      },
+      {
+        "name": "Lokaranjan Mahal",
+        "category": "tourism.attraction",
+        "address": "ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3039128,
+        "lon": 76.6649535,
+        "distance_from_center_km": 1.1
+      },
+      {
+        "name": "Srikantadatta Narasimharaja Wodeyar Snow City",
+        "category": "tourism.attraction",
+        "address": "Mirza Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3054006,
+        "lon": 76.6657562,
+        "distance_from_center_km": 1.1
+      },
+      {
+        "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
+        "category": "entertainment.museum",
+        "address": "Irwin Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3144795,
+        "lon": 76.6575209,
+        "distance_from_center_km": 1.1
+      },
+      {
+        "name": "Mysuru Rail Museum",
+        "category": "entertainment.museum",
+        "address": "Krishnaraja Sagara Road, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3158751,
+        "lon": 76.643859,
+        "distance_from_center_km": 1.7
+      },
+      {
+        "name": "Regional Museum of Natural History Mysore",
+        "category": "entertainment.museum",
+        "address": "Bannur Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3057492,
+        "lon": 76.6743727,
+        "distance_from_center_km": 2.1
+      },
+      {
+        "name": "Vishwam Museum",
+        "category": "entertainment.museum",
+        "address": "Ooty Road, JP Nagar, Mysuru - 570001, Karnataka, India",
+        "lat": 12.2841841,
+        "lon": 76.6581876,
+        "distance_from_center_km": 2.4
+      },
+      {
+        "name": "Melody World Wax Museum",
+        "category": "entertainment.museum",
+        "address": "Vihara Marga, Siddhartha Nagar, Mysuru - 570010, Karnataka, India",
+        "lat": 12.3023964,
+        "lon": 76.6777198,
+        "distance_from_center_km": 2.4,
+        "opening_hours": "10:00-19:00"
+      },
+      {
+        "name": "Curzon Park",
+        "category": "leisure.park",
+        "address": "Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3077608,
+        "lon": 76.6546796,
+        "distance_from_center_km": 0.3
+      },
+      {
+        "name": "Vishnuvardhan Park",
+        "category": "leisure.park",
+        "address": "Ittigegudu, Mysuru - 570001, Karnataka, India",
+        "lat": 12.306616,
+        "lon": 76.6593311,
+        "distance_from_center_km": 0.5
+      },
+      {
+        "name": "Tataiah Park",
+        "category": "leisure.park",
+        "address": "Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3073562,
+        "lon": 76.6526164,
+        "distance_from_center_km": 0.4
+      },
+      {
+        "name": "Vishwamanava Park",
+        "category": "leisure.park",
+        "address": "Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3014374,
+        "lon": 76.6544492,
+        "distance_from_center_km": 0.4
+      },
+      {
+        "name": "Hotel Udupi",
+        "category": "catering.restaurant",
+        "address": "Ramanuja Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.30123,
+        "lon": 76.6545342,
+        "distance_from_center_km": 0.4
+      },
+      {
+        "name": "Rajabhavan Hotel",
+        "category": "catering.restaurant",
+        "address": "Lakshmivilas Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3067174,
+        "lon": 76.651169,
+        "distance_from_center_km": 0.5
+      },
+      {
+        "name": "Parklane Hotel",
+        "category": "catering.restaurant",
+        "address": "Sri Harsha Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3086497,
+        "lon": 76.6583683,
+        "distance_from_center_km": 0.5
+      },
+      {
+        "name": "Hotel Zameera",
+        "category": "catering.restaurant",
+        "address": "Chandragupta Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3100962,
+        "lon": 76.6566137,
+        "distance_from_center_km": 0.6
+      },
+      {
+        "name": "Infinit",
+        "category": "catering.restaurant",
+        "address": "Bangalore Nilgiri Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3084028,
+        "lon": 76.6597502,
+        "distance_from_center_km": 0.6
+      },
+      {
+        "name": "The Veg Kitchen Vegetarian Restaurant",
+        "category": "catering.restaurant",
+        "address": "Ramavilas road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3055775,
+        "lon": 76.6498367,
+        "distance_from_center_km": 0.6
+      },
+      {
+        "name": "Cafe Aramane",
+        "category": "catering.cafe",
+        "address": "Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3055758,
+        "lon": 76.651925,
+        "distance_from_center_km": 0.4
+      },
+      {
+        "name": "Mud Café",
+        "category": "catering.cafe",
+        "address": "Lakshmi Vilas Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3063109,
+        "lon": 76.6500816,
+        "distance_from_center_km": 0.6
+      },
+      {
+        "name": "Siddhartha",
+        "category": "catering.cafe",
+        "address": "Guest House Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3084725,
+        "lon": 76.660436,
+        "distance_from_center_km": 0.7
+      },
+      {
+        "name": "Murali café",
+        "category": "catering.cafe",
+        "address": "Soji Street, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3110966,
+        "lon": 76.6567825,
+        "distance_from_center_km": 0.7
+      },
+      {
+        "name": "Hangout Cafe & Bistro",
+        "category": "catering.cafe",
+        "address": "Narayana Shastri Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3050449,
+        "lon": 76.6472732,
+        "distance_from_center_km": 0.9
+      },
+      {
+        "name": "New Mysore Refreshments",
+        "category": "catering.cafe",
+        "address": "4th Cross Road, Ittigegudu, Mysuru - 570001, Karnataka, India",
+        "lat": 12.3016882,
+        "lon": 76.6639943,
+        "distance_from_center_km": 1.0
+      }
+    ],
+    "named_places": [
+      {
+        "query": "Mysore Zoo",
+        "found": true,
+        "name": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+        "lat": 12.3023494,
+        "lon": 76.6633671,
+        "distance_from_center_km": 0.9
+      }
+    ]
+  },
+  "itineraries": {
+    "with_context": {
+      "final_itinerary": {
+        "request_id": "3efeee01-f034-49d9-b266-7edeb94fdc6a",
+        "destination": "Mysuru, KA, India",
+        "num_days": 1,
+        "itinerary": [
+          {
+            "day": 1,
+            "date": "2026-11-30",
+            "activities": [
+              {
+                "activity_id": "A1",
+                "name": "Drive Bengaluru to Mysuru",
+                "description": "Door‑to‑door drive from Bengaluru to Mysuru as per routing API",
+                "location": "Bengaluru, KA, India to Mysuru, KA, India",
+                "start_time": "07:00",
+                "end_time": "08:38",
+                "duration_minutes": 98,
+                "category": "transport",
+                "origin": "Bengaluru, KA, India",
+                "destination": "Mysuru, KA, India",
+                "mode": "drive",
+                "satisfies_propositions": [],
+                "notes": "Other options: train (approx 2h) [estimate], bus (approx 2h30) [estimate]"
+              },
+              {
+                "activity_id": "A2",
+                "name": "Walk to Mysore Palace",
+                "description": "Short walk from drop‑off point to the palace entrance",
+                "location": "Mysore Palace, Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "start_time": "08:40",
+                "end_time": "08:50",
+                "duration_minutes": 10,
+                "category": "transport",
+                "origin": "Mysuru, KA, India",
+                "destination": "Mysore Palace, Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "mode": "walk",
+                "satisfies_propositions": [],
+                "notes": "Estimated walking time"
+              },
+              {
+                "activity_id": "A3",
+                "name": "Visit Mysore Palace",
+                "description": "Explore the historic Mysore Palace, including main hall and museum sections",
+                "location": "Mysore Palace, Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "start_time": "09:00",
+                "end_time": "12:00",
+                "duration_minutes": 180,
+                "category": "sightseeing",
+                "satisfies_propositions": [],
+                "notes": "User requested at least 3 hrs; opening hours need checking"
+              },
+              {
+                "activity_id": "A4",
+                "name": "Walk to Mysore Zoo",
+                "description": "Walk from the palace area to the zoo entrance",
+                "location": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+                "start_time": "12:05",
+                "end_time": "12:15",
+                "duration_minutes": 10,
+                "category": "transport",
+                "origin": "Mysore Palace, Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "destination": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+                "mode": "walk",
+                "satisfies_propositions": [],
+                "notes": "User wanted arrival by 11 am; adjusted due to 3 hr palace visit"
+              },
+              {
+                "activity_id": "A5",
+                "name": "Visit Mysore Zoo",
+                "description": "See animal exhibits and enjoy the zoo grounds",
+                "location": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+                "start_time": "12:20",
+                "end_time": "15:20",
+                "duration_minutes": 180,
+                "category": "attraction",
+                "satisfies_propositions": [],
+                "notes": "Planned 3 hrs visit; opening hours need checking"
+              },
+              {
+                "activity_id": "A6",
+                "name": "Walk to Hotel Udupi",
+                "description": "Walk to nearby restaurant for lunch",
+                "location": "Hotel Udupi, Ramanuja Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "start_time": "15:25",
+                "end_time": "15:35",
+                "duration_minutes": 10,
+                "category": "transport",
+                "origin": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+                "destination": "Hotel Udupi, Ramanuja Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "mode": "walk",
+                "satisfies_propositions": [],
+                "notes": "Estimated walking time"
+              },
+              {
+                "activity_id": "A7",
+                "name": "Lunch at Hotel Udupi",
+                "description": "Relaxed lunch with local cuisine",
+                "location": "Hotel Udupi, Ramanuja Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+                "start_time": "15:40",
+                "end_time": "16:20",
+                "duration_minutes": 40,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": "Opening hours need checking"
+              }
+            ]
+          }
+        ],
+        "metadata": {
+          "iteration": 0,
+          "generated_at": "2026-11-30T11:54:23.570389+05:30",
+          "model_used": "openai/gpt-oss-120b",
+          "all_propositions_satisfied": false,
+          "generation_mode": "with_context"
+        },
+        "context": {
+          "provider": "geoapify",
+          "source": "Bangalore, India",
+          "destination": "Mysuru, India",
+          "travel": {
+            "provider": "geoapify",
+            "source": {
+              "query": "Bangalore, India",
+              "name": "Bengaluru, KA, India",
+              "lat": 12.9767936,
+              "lon": 77.590082,
+              "country_code": "in",
+              "result_type": "city"
+            },
+            "destination": {
+              "query": "Mysuru, India",
+              "name": "Mysuru, KA, India",
+              "lat": 12.3051828,
+              "lon": 76.6553609,
+              "country_code": "in",
+              "result_type": "city"
+            },
+            "straight_line_km": 125.9,
+            "options": [
+              {
+                "mode": "drive",
+                "label": "car / taxi",
+                "distance_km": 141.8,
+                "duration_minutes": 98,
+                "source": "geoapify"
+              }
+            ],
+            "recommended": {
+              "mode": "drive",
+              "label": "car / taxi",
+              "distance_km": 141.8,
+              "duration_minutes": 98,
+              "source": "geoapify"
+            },
+            "unavailable_modes": [
+              {
+                "mode": "transit",
+                "reason": "Geoapify HTTP 400: {\"statusCode\":400,\"error\":\"Bad Request\",\"message\":\"Cannot reach destination - too far from a transit stop\"}"
+              }
+            ]
+          },
+          "destination_location": {
+            "query": "Mysuru, India",
+            "name": "Mysuru, KA, India",
+            "lat": 12.3051828,
+            "lon": 76.6553609,
+            "country_code": "in",
+            "result_type": "city"
+          },
+          "places": [
+            {
+              "name": "Mysore Palace",
+              "category": "tourism.sights",
+              "address": "Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3052197,
+              "lon": 76.6553846,
+              "distance_from_center_km": 0.0,
+              "website": "http://www.mysorepalace.gov.in/"
+            },
+            {
+              "name": "Narasimharaja Wodeyar",
+              "category": "tourism.sights",
+              "address": "New Statue Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3082788,
+              "lon": 76.6558257,
+              "distance_from_center_km": 0.3
+            },
+            {
+              "name": "Krishnaraja Wodeyar",
+              "category": "tourism.sights",
+              "address": "Krishna Rajendra Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3087837,
+              "lon": 76.6530657,
+              "distance_from_center_km": 0.5
+            },
+            {
+              "name": "North Gate Palace View",
+              "category": "tourism.attraction",
+              "address": "New Statue Circle, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3073526,
+              "lon": 76.6557224,
+              "distance_from_center_km": 0.2
+            },
+            {
+              "name": "KPC Glass House",
+              "category": "tourism.attraction",
+              "address": "Vinoba Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.310159,
+              "lon": 76.6480638,
+              "distance_from_center_km": 1.0
+            },
+            {
+              "name": "The Largest Tyre of India",
+              "category": "tourism.attraction",
+              "address": "Sayyaji Rao Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3132167,
+              "lon": 76.6518592,
+              "distance_from_center_km": 1.0
+            },
+            {
+              "name": "Lokaranjan Mahal",
+              "category": "tourism.attraction",
+              "address": "ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3039128,
+              "lon": 76.6649535,
+              "distance_from_center_km": 1.1
+            },
+            {
+              "name": "Srikantadatta Narasimharaja Wodeyar Snow City",
+              "category": "tourism.attraction",
+              "address": "Mirza Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3054006,
+              "lon": 76.6657562,
+              "distance_from_center_km": 1.1
+            },
+            {
+              "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
+              "category": "entertainment.museum",
+              "address": "Irwin Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3144795,
+              "lon": 76.6575209,
+              "distance_from_center_km": 1.1
+            },
+            {
+              "name": "Mysuru Rail Museum",
+              "category": "entertainment.museum",
+              "address": "Krishnaraja Sagara Road, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3158751,
+              "lon": 76.643859,
+              "distance_from_center_km": 1.7
+            },
+            {
+              "name": "Regional Museum of Natural History Mysore",
+              "category": "entertainment.museum",
+              "address": "Bannur Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3057492,
+              "lon": 76.6743727,
+              "distance_from_center_km": 2.1
+            },
+            {
+              "name": "Vishwam Museum",
+              "category": "entertainment.museum",
+              "address": "Ooty Road, JP Nagar, Mysuru - 570001, Karnataka, India",
+              "lat": 12.2841841,
+              "lon": 76.6581876,
+              "distance_from_center_km": 2.4
+            },
+            {
+              "name": "Melody World Wax Museum",
+              "category": "entertainment.museum",
+              "address": "Vihara Marga, Siddhartha Nagar, Mysuru - 570010, Karnataka, India",
+              "lat": 12.3023964,
+              "lon": 76.6777198,
+              "distance_from_center_km": 2.4,
+              "opening_hours": "10:00-19:00"
+            },
+            {
+              "name": "Curzon Park",
+              "category": "leisure.park",
+              "address": "Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3077608,
+              "lon": 76.6546796,
+              "distance_from_center_km": 0.3
+            },
+            {
+              "name": "Vishnuvardhan Park",
+              "category": "leisure.park",
+              "address": "Ittigegudu, Mysuru - 570001, Karnataka, India",
+              "lat": 12.306616,
+              "lon": 76.6593311,
+              "distance_from_center_km": 0.5
+            },
+            {
+              "name": "Tataiah Park",
+              "category": "leisure.park",
+              "address": "Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3073562,
+              "lon": 76.6526164,
+              "distance_from_center_km": 0.4
+            },
+            {
+              "name": "Vishwamanava Park",
+              "category": "leisure.park",
+              "address": "Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3014374,
+              "lon": 76.6544492,
+              "distance_from_center_km": 0.4
+            },
+            {
+              "name": "Hotel Udupi",
+              "category": "catering.restaurant",
+              "address": "Ramanuja Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.30123,
+              "lon": 76.6545342,
+              "distance_from_center_km": 0.4
+            },
+            {
+              "name": "Rajabhavan Hotel",
+              "category": "catering.restaurant",
+              "address": "Lakshmivilas Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3067174,
+              "lon": 76.651169,
+              "distance_from_center_km": 0.5
+            },
+            {
+              "name": "Parklane Hotel",
+              "category": "catering.restaurant",
+              "address": "Sri Harsha Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3086497,
+              "lon": 76.6583683,
+              "distance_from_center_km": 0.5
+            },
+            {
+              "name": "Hotel Zameera",
+              "category": "catering.restaurant",
+              "address": "Chandragupta Road, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3100962,
+              "lon": 76.6566137,
+              "distance_from_center_km": 0.6
+            },
+            {
+              "name": "Infinit",
+              "category": "catering.restaurant",
+              "address": "Bangalore Nilgiri Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3084028,
+              "lon": 76.6597502,
+              "distance_from_center_km": 0.6
+            },
+            {
+              "name": "The Veg Kitchen Vegetarian Restaurant",
+              "category": "catering.restaurant",
+              "address": "Ramavilas road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3055775,
+              "lon": 76.6498367,
+              "distance_from_center_km": 0.6
+            },
+            {
+              "name": "Cafe Aramane",
+              "category": "catering.cafe",
+              "address": "Sayyaji Rao Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3055758,
+              "lon": 76.651925,
+              "distance_from_center_km": 0.4
+            },
+            {
+              "name": "Mud Café",
+              "category": "catering.cafe",
+              "address": "Lakshmi Vilas Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3063109,
+              "lon": 76.6500816,
+              "distance_from_center_km": 0.6
+            },
+            {
+              "name": "Siddhartha",
+              "category": "catering.cafe",
+              "address": "Guest House Road, Nazarbad, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3084725,
+              "lon": 76.660436,
+              "distance_from_center_km": 0.7
+            },
+            {
+              "name": "Murali café",
+              "category": "catering.cafe",
+              "address": "Soji Street, Mandi Mohalla, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3110966,
+              "lon": 76.6567825,
+              "distance_from_center_km": 0.7
+            },
+            {
+              "name": "Hangout Cafe & Bistro",
+              "category": "catering.cafe",
+              "address": "Narayana Shastri Road, Vani Vilas, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3050449,
+              "lon": 76.6472732,
+              "distance_from_center_km": 0.9
+            },
+            {
+              "name": "New Mysore Refreshments",
+              "category": "catering.cafe",
+              "address": "4th Cross Road, Ittigegudu, Mysuru - 570001, Karnataka, India",
+              "lat": 12.3016882,
+              "lon": 76.6639943,
+              "distance_from_center_km": 1.0
+            }
+          ],
+          "named_places": [
+            {
+              "query": "Mysore Zoo",
+              "found": true,
+              "name": "Mysore Zoo Parking, ಮುಖ್ಯ ರಸ್ತೆ, Ittigegudu, Mysuru - 570001, KA, India",
+              "lat": 12.3023494,
+              "lon": 76.6633671,
+              "distance_from_center_km": 0.9
+            }
+          ]
+        }
+      },
+      "converged": false,
+      "iterations_used": 0,
+      "history": [],
+      "verification_status": "unavailable"
+    },
+    "without_context": {
+      "final_itinerary": {
+        "request_id": "d5515d47-21e0-42ef-b721-8a9f279c1b7f",
+        "destination": "Mysuru, India",
+        "num_days": 1,
+        "itinerary": [
+          {
+            "day": 1,
+            "date": "2026-11-30",
+            "activities": [
+              {
+                "activity_id": "A1",
+                "name": "Travel Bangalore to Mysuru",
+                "description": "Train ride from Bangalore to Mysuru",
+                "location": "Bangalore City Railway Station, Bangalore to Mysuru Junction, Mysuru",
+                "start_time": "05:30",
+                "end_time": "08:30",
+                "duration_minutes": 180,
+                "category": "transport",
+                "origin": "Bangalore City Railway Station, Bangalore",
+                "destination": "Mysuru Junction, Mysuru",
+                "mode": "train",
+                "satisfies_propositions": [],
+                "notes": "Estimated schedule; check actual train times and ticket availability."
+              },
+              {
+                "activity_id": "A2",
+                "name": "Transfer to Mysore Palace",
+                "description": "Walk or short taxi ride to the palace",
+                "location": "Mysuru Junction, Mysuru to Mysore Palace, Mysuru",
+                "start_time": "08:30",
+                "end_time": "08:45",
+                "duration_minutes": 15,
+                "category": "transport",
+                "origin": "Mysuru Junction, Mysuru",
+                "destination": "Mysore Palace, Mysuru",
+                "mode": "walk",
+                "satisfies_propositions": [],
+                "notes": "~5 km; walking is feasible, taxi slightly faster."
+              },
+              {
+                "activity_id": "A3",
+                "name": "Visit Mysore Palace",
+                "description": "Explore the historic Mysore Palace",
+                "location": "Mysore Palace, Mysuru",
+                "start_time": "09:00",
+                "end_time": "12:00",
+                "duration_minutes": 180,
+                "category": "sightseeing",
+                "satisfies_propositions": [],
+                "notes": "User requested at least 3 hours. Opening hours typically 10:00‑5:30; verify for 9:00 entry."
+              },
+              {
+                "activity_id": "A4",
+                "name": "Transfer to Mysore Zoo",
+                "description": "Taxi ride to the zoo",
+                "location": "Mysore Palace, Mysuru to Mysore Zoo, Mysuru",
+                "start_time": "12:00",
+                "end_time": "12:20",
+                "duration_minutes": 20,
+                "category": "transport",
+                "origin": "Mysore Palace, Mysuru",
+                "destination": "Mysore Zoo, Mysuru",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Travel time ~15‑20 min. User wanted arrival by 11:00, but realistic travel suggests later; adjust if earlier departure possible."
+              },
+              {
+                "activity_id": "A5",
+                "name": "Visit Mysore Zoo",
+                "description": "Explore the zoo and see wildlife exhibits",
+                "location": "Mysore Zoo, Mysuru",
+                "start_time": "12:30",
+                "end_time": "15:30",
+                "duration_minutes": 180,
+                "category": "sightseeing",
+                "satisfies_propositions": [],
+                "notes": "Allow 2‑3 hours. Check opening hours (typically 9:30‑5:30)."
+              },
+              {
+                "activity_id": "A6",
+                "name": "Return to Bangalore",
+                "description": "Train ride back to Bangalore",
+                "location": "Mysuru Junction, Mysuru to Bangalore City Railway Station, Bangalore",
+                "start_time": "16:00",
+                "end_time": "19:00",
+                "duration_minutes": 180,
+                "category": "transport",
+                "origin": "Mysuru Junction, Mysuru",
+                "destination": "Bangalore City Railway Station, Bangalore",
+                "mode": "train",
+                "satisfies_propositions": [],
+                "notes": "Evening departure; verify train schedule."
+              }
+            ]
+          }
+        ],
+        "metadata": {
+          "iteration": 0,
+          "generated_at": "2026-11-30T11:54:54.502747+05:30",
+          "model_used": "openai/gpt-oss-120b",
+          "all_propositions_satisfied": false,
+          "generation_mode": "without_context"
+        }
+      },
+      "converged": false,
+      "iterations_used": 0,
+      "history": [],
+      "verification_status": "unavailable"
+    }
+  }
+}

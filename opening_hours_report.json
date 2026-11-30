@@ -1,0 +1,83 @@
+{
+    "opening_hours_results": [
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "Opening hours are unavailable."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        },
+        {
+            "status": "unknown",
+            "satisfied": null,
+            "reason": "No place fact found."
+        }
+    ],
+    "total_checked": 15,
+    "satisfied": 0,
+    "violations": 0,
+    "unknown": 15
+}

@@ -1,0 +1,134 @@
+{
+    "travel": [
+        {
+            "origin": "Bengaluru, KA, India",
+            "destination": "Mysuru, KA, India",
+            "mode": "drive",
+            "duration_minutes": 97.24,
+            "distance_km": 141.79,
+            "source": "Geoapify Routing API"
+        }
+    ],
+    "places": [
+        {
+            "name": "Alipur Zoological Gardens",
+            "place_id": "51eeceda6d174a5340596c43c5387fcb3c40c00208920306416c69707572e2031a67656f6e616d65733a6c6f63616c6974793a3132363832343034",
+            "opening_hours_raw": " Mo-We,Fr-Su 09:00-17:00; Th off",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-26T13:20:17.693434+00:00"
+        },
+        {
+            "name": "Mysore Palace",
+            "place_id": "5155d33fd2f1295340599b30abc1459c2840f00102f90106b41e2700000000c0020192030d4d79736f72652050616c616365",
+            "opening_hours_raw": "Mo-Su 10:00-17:30",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T12:50:13.854850+00:00"
+        },
+        {
+            "name": "ভিক্টোরিয়া মেমোরিয়াল হল",
+            "place_id": "5140a6b569ec15564059f9c32a39828b3640f00102f901aed6270200000000c00201920311566963746f726961204d656d6f7269616c",
+            "opening_hours_raw": "Tu-Fr 10:00-18:00, Sa-Su 10:00-20:00, PH closed",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:38:56.407503+00:00"
+        },
+        {
+            "name": "The Blue Yonder",
+            "place_id": "5126eabb114cf553405920d50b9986e02740f00103f90161ec4ccf00000000c0020392030f54686520426c756520596f6e646572e203256f70656e7374726565746d61703a616464726573733a6e6f64652f33343737393234393631",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T06:54:38.662305+00:00"
+        },
+        {
+            "name": "Pension de famille de la Bourdonnais",
+            "place_id": "51877f22603ef5534059fb4f487c38da2740f00103f901195c1c0d01000000c0020192031a477565737420486f757365204c6120426f7572646f6e6e616973e203236f70656e7374726565746d61703a76656e75653a6e6f64652f34353134393239363839",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T06:55:07.061141+00:00"
+        },
+        {
+            "name": "Rue de L'eveche",
+            "place_id": "517445292158f5534059132ba391cfdb2740c0020492030f527565206465204c27657665636865e203266f70656e7374726565746d61703a7374726565743a706f6c796c696e653a3234373239333236",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T06:55:24.478645+00:00"
+        },
+        {
+            "name": "18, Rue CAPITAINE MARIUS XAVIER, Grand Bazaar, Puducherry - 605001, PY, India",
+            "place_id": "511b95e53540f5534059dec02ed4abde2740f00102f9013c8d184700000000c00203e203246f70656e7374726565746d61703a616464726573733a7761792f31313932373931333536",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T06:55:45.016302+00:00"
+        },
+        {
+            "name": "Roland Hotel",
+            "place_id": "51e76ed74bd3165640594b25975a4a893640f00102f901035a671500000000c0020192030c526f6c616e6420486f74656c",
+            "opening_hours_raw": "24/7",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:38:53.708398+00:00"
+        },
+        {
+            "name": "Indian Coffee House",
+            "place_id": "512233bcfe4917564059df52ce177b933640f00103f9012dae761001000000c00201920313496e6469616e20436f6666656520486f757365",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:38:58.508445+00:00"
+        },
+        {
+            "name": "Kolkata",
+            "place_id": "51c22a830f4a1756405941b0f4eb98923640f00101f901f3258f0000000000c002089203074b6f6c6b617461",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:39:00.078641+00:00"
+        },
+        {
+            "name": "Muktaram Babu Street",
+            "place_id": "5147a1760918175640590757e5e72b953640f00102f9010d57170600000000c002049203144d756b746172616d204261627520537472656574",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:39:01.410792+00:00"
+        },
+        {
+            "name": "Pow Hing express",
+            "place_id": "51beef294ad316564059b40f689f7d913640f00103f90137a7291b03000000c00201920310506f772048696e672065787072657373",
+            "opening_hours_raw": "Mo-Su 12:30-23:00",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:39:02.833114+00:00"
+        },
+        {
+            "name": "Sayyaji Rao Road",
+            "place_id": "5182e8a4524729534059b5c766a263a62840f00102f90146b1ad0d00000000c0020492031053617979616a692052616f20526f6164",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:55:34.262994+00:00"
+        },
+        {
+            "name": "Mysore Zoo Parking",
+            "place_id": "5183ef479b742a53405932ee618acd9a2840f00102f901ea42021500000000c002019203124d79736f7265205a6f6f205061726b696e67",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:55:36.002910+00:00"
+        },
+        {
+            "name": "Mysuru",
+            "place_id": "51f024d86ef1295340597a9a82eb409c2840f00103f901705e477b00000000c002089203064d7973757275",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-30T07:55:38.768306+00:00"
+        }
+    ]
+}

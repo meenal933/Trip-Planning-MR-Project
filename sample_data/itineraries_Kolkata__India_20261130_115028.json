@@ -1,0 +1,1062 @@
+{
+  "request": "Plan a 1 day trip to Kolkata from Bangalore I want to visit Victoria memorial  early morning followed by visiting the tigers  at 10 am and unicorns",
+  "locations": {
+    "source": "Bangalore, India",
+    "destination": "Kolkata, India",
+    "named_places": [
+      "Victoria Memorial"
+    ],
+    "method": "llm"
+  },
+  "context": {
+    "provider": "geoapify",
+    "source": "Bangalore, India",
+    "destination": "Kolkata, India",
+    "travel": {
+      "provider": "geoapify",
+      "source": {
+        "query": "Bangalore, India",
+        "name": "Bengaluru, KA, India",
+        "lat": 12.9767936,
+        "lon": 77.590082,
+        "country_code": "in",
+        "result_type": "city"
+      },
+      "destination": {
+        "query": "Kolkata, India",
+        "name": "Kolkata, WB, India",
+        "lat": 22.5726459,
+        "lon": 88.3638953,
+        "country_code": "in",
+        "result_type": "city"
+      },
+      "straight_line_km": 1560.6,
+      "options": [
+        {
+          "mode": "flight",
+          "label": "flight (estimated)",
+          "distance_km": 1716.7,
+          "duration_minutes": 309,
+          "in_air_minutes": 129,
+          "source": "estimate",
+          "note": "Estimated from great-circle distance plus 180 min for airport procedures; check actual flight schedules."
+        },
+        {
+          "mode": "drive",
+          "label": "car / taxi",
+          "distance_km": 1973.5,
+          "duration_minutes": 1653,
+          "source": "geoapify"
+        }
+      ],
+      "recommended": {
+        "mode": "flight",
+        "label": "flight (estimated)",
+        "distance_km": 1716.7,
+        "duration_minutes": 309,
+        "in_air_minutes": 129,
+        "source": "estimate",
+        "note": "Estimated from great-circle distance plus 180 min for airport procedures; check actual flight schedules."
+      },
+      "unavailable_modes": [
+        {
+          "mode": "transit",
+          "reason": "Geoapify HTTP 400: {\"statusCode\":400,\"error\":\"Bad Request\",\"message\":\"Path distance exceeds the max distance limit\"}"
+        }
+      ]
+    },
+    "destination_location": {
+      "query": "Kolkata, India",
+      "name": "Kolkata, WB, India",
+      "lat": 22.5726459,
+      "lon": 88.3638953,
+      "country_code": "in",
+      "result_type": "city"
+    },
+    "places": [
+      {
+        "name": "House of Raja Subodh Chandra Basu Mallik",
+        "category": "tourism.sights",
+        "address": "Creek Row, Chandni Chowk, Kolkata - 700013, West Bengal, India",
+        "lat": 22.5632601,
+        "lon": 88.3604397,
+        "distance_from_center_km": 1.1
+      },
+      {
+        "name": "Colesworthy Grant Memorial",
+        "category": "tourism.sights",
+        "address": "BBD Bag North, B. B. D. Bagh, Kolkata - 700069, West Bengal, India",
+        "lat": 22.5732146,
+        "lon": 88.3499521,
+        "distance_from_center_km": 1.4
+      },
+      {
+        "name": "Job Charnock’s Mausoleum",
+        "category": "tourism.sights",
+        "address": "Hare Street, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+        "lat": 22.5706827,
+        "lon": 88.3460495,
+        "distance_from_center_km": 1.8
+      },
+      {
+        "name": "Shaheed Minar",
+        "category": "tourism.sights",
+        "address": "Dufferin Road, Esplanade, Kolkata - 700001, West Bengal, India",
+        "lat": 22.5628771,
+        "lon": 88.3492614,
+        "distance_from_center_km": 1.9
+      },
+      {
+        "name": "Frances Johnson’s Mausoleum",
+        "category": "tourism.sights",
+        "address": "Church Lane, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+        "lat": 22.5707385,
+        "lon": 88.3458818,
+        "distance_from_center_km": 1.9
+      },
+      {
+        "name": "The Black Hole Monument",
+        "category": "tourism.sights",
+        "address": "Church Lane, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+        "lat": 22.5706565,
+        "lon": 88.3453418,
+        "distance_from_center_km": 1.9
+      },
+      {
+        "name": "Chinese Alms House",
+        "category": "tourism.attraction",
+        "address": "Khirode Vidya Binode Avanue, Central Avenue 2, Kolkata - 700073, West Bengal, India",
+        "lat": 22.5734827,
+        "lon": 88.3565139,
+        "distance_from_center_km": 0.8,
+        "website": "https://www.immersivetrails.com/stories/blog/glimpses-from-calcuttas-old-chinatown-the-oldest-chinatown-outside-southeast-asia"
+      },
+      {
+        "name": "Old Jewish Girls’ School",
+        "category": "tourism.attraction",
+        "address": "Pollock Street, Bara Bazar, Kolkata - 700073, West Bengal, India",
+        "lat": 22.5755026,
+        "lon": 88.3525943,
+        "distance_from_center_km": 1.2
+      },
+      {
+        "name": "Tagore's House",
+        "category": "tourism.attraction",
+        "address": "246D, Rabindra Sarani, Jorasanko North, Kolkata - 700007, West Bengal, India",
+        "lat": 22.5848714,
+        "lon": 88.3582411,
+        "distance_from_center_km": 1.5,
+        "website": "http://www.rbu.ac.in/museum"
+      },
+      {
+        "name": "Statue of Vladimir Lenin",
+        "category": "tourism.attraction",
+        "address": "Chowringhee Road, Esplanade, Kolkata - 700001, West Bengal, India",
+        "lat": 22.5651051,
+        "lon": 88.3510583,
+        "distance_from_center_km": 1.6
+      },
+      {
+        "name": "Black Hole of Calcutta",
+        "category": "tourism.attraction",
+        "address": "Netaji Subhash Road, B. B. D. Bagh, Kolkata - 700069, West Bengal, India",
+        "lat": 22.5733188,
+        "lon": 88.3479518,
+        "distance_from_center_km": 1.6
+      },
+      {
+        "name": "Marble Palace",
+        "category": "entertainment.museum",
+        "address": "Muktaram Babu Street, Machua Bazar, Kolkata - 700007, West Bengal, India",
+        "lat": 22.5821271,
+        "lon": 88.3602101,
+        "distance_from_center_km": 1.1
+      },
+      {
+        "name": "House of Pandit Ishwar Chandra Vidyasagar",
+        "category": "entertainment.museum",
+        "address": "Brindaban Mullick Lane, City College, Kolkata - 700006, West Bengal, India",
+        "lat": 22.5817327,
+        "lon": 88.371842,
+        "distance_from_center_km": 1.3
+      },
+      {
+        "name": "Raja Rammohun Roy Memorial Museum",
+        "category": "entertainment.museum",
+        "address": "Raja Rammohan Sarani, City College, Kolkata - 700006, West Bengal, India",
+        "lat": 22.5832127,
+        "lon": 88.3712475,
+        "distance_from_center_km": 1.4
+      },
+      {
+        "name": "Jorasanko Thakur Bari",
+        "category": "entertainment.museum",
+        "address": "Madan Chatterjee Lane, Machua Bazar North, Kolkata - 700007, West Bengal, India",
+        "lat": 22.5850026,
+        "lon": 88.3590491,
+        "distance_from_center_km": 1.5
+      },
+      {
+        "name": "Kolkata Police Museum",
+        "category": "entertainment.museum",
+        "address": "Acharya Prafulla Chandra Bose Road, Circular Canal, Kolkata - 700006, West Bengal, India",
+        "lat": 22.5827227,
+        "lon": 88.3738362,
+        "distance_from_center_km": 1.5
+      },
+      {
+        "name": "College Square Park",
+        "category": "leisure.park",
+        "address": "Bow Bazar North, Kolkata, India",
+        "lat": 22.5746533,
+        "lon": 88.3639048,
+        "distance_from_center_km": 0.2
+      },
+      {
+        "name": "Sradhananda Park",
+        "category": "leisure.park",
+        "address": "Baithakkhana, Kolkata, India",
+        "lat": 22.5723707,
+        "lon": 88.3672681,
+        "distance_from_center_km": 0.3
+      },
+      {
+        "name": "Lebutala Children's Park",
+        "category": "leisure.park",
+        "address": "Chandni Chowk East, Kolkata - 700009, West Bengal, India",
+        "lat": 22.5658527,
+        "lon": 88.3657974,
+        "distance_from_center_km": 0.8
+      },
+      {
+        "name": "Santosh Mitra Square",
+        "category": "leisure.park",
+        "address": "Chandni Chowk East, Kolkata, India",
+        "lat": 22.5658629,
+        "lon": 88.3655387,
+        "distance_from_center_km": 0.8
+      },
+      {
+        "name": "Indian Coffee House",
+        "category": "catering.restaurant",
+        "address": "15, Bankim Chatterjee Street, Bow Bazar North, Kolkata - 700073, West Bengal, India",
+        "lat": 22.576097,
+        "lon": 88.3638913,
+        "distance_from_center_km": 0.4
+      },
+      {
+        "name": "Sea Voi Eating House",
+        "category": "catering.restaurant",
+        "address": "Khirode Vidya Binode Avanue, Central Avenue 2, Kolkata - 700073, West Bengal, India",
+        "lat": 22.5736239,
+        "lon": 88.3563641,
+        "distance_from_center_km": 0.8
+      },
+      {
+        "name": "Pow Hing express",
+        "category": "catering.restaurant",
+        "address": "35, Chittaranjan Avenue, Bowbazar, Kolkata - 700012, West Bengal, India",
+        "lat": 22.5683231,
+        "lon": 88.3566461,
+        "distance_from_center_km": 0.9,
+        "opening_hours": "Mo-Su 12:30-23:00"
+      },
+      {
+        "name": "Shree Ram Dhaba",
+        "category": "catering.restaurant",
+        "address": "Mahatma Gandhi Road, Bara Bazar, Kolkata - 700007, West Bengal, India",
+        "lat": 22.5793315,
+        "lon": 88.3589352,
+        "distance_from_center_km": 0.9
+      },
+      {
+        "name": "IRCTC RESTAURANT CUM FOOD PLAZA (SEALDAH)",
+        "category": "catering.restaurant",
+        "address": "Bepin Behari Ganguly Street, Sealdah, Kolkata - 700009, West Bengal, India",
+        "lat": 22.5672276,
+        "lon": 88.3709187,
+        "distance_from_center_km": 0.9
+      },
+      {
+        "name": "Pow Hing",
+        "category": "catering.restaurant",
+        "address": "Sun Yat Sen Street, Central Avenue 2, Kolkata - 700012, West Bengal, India",
+        "lat": 22.5730445,
+        "lon": 88.3545662,
+        "distance_from_center_km": 1.0,
+        "website": "https://www.pouchong.com/"
+      },
+      {
+        "name": "Paramount Juices & Shakes",
+        "category": "catering.cafe",
+        "address": "Bankim Chatterjee Street, Bow Bazar North, Kolkata - 700073, West Bengal, India",
+        "lat": 22.5740334,
+        "lon": 88.3645532,
+        "distance_from_center_km": 0.2
+      },
+      {
+        "name": "Cafe Coffee Day",
+        "category": "catering.cafe",
+        "address": "Chittaranjan Avenue, Bowbazar, Kolkata - 700012, West Bengal, India",
+        "lat": 22.5682681,
+        "lon": 88.3565434,
+        "distance_from_center_km": 0.9
+      },
+      {
+        "name": "Nizam's",
+        "category": "catering.cafe",
+        "address": "22-23, Hogg St, Dharmatala, Kolkata - 700087, West Bengal, India",
+        "lat": 22.5621436,
+        "lon": 88.3535384,
+        "distance_from_center_km": 1.6
+      },
+      {
+        "name": "Barista",
+        "category": "catering.cafe",
+        "address": "Humayun Place, Dharmatala, Kolkata - 700087, West Bengal, India",
+        "lat": 22.5605463,
+        "lon": 88.3514908,
+        "distance_from_center_km": 1.9
+      },
+      {
+        "name": "Raj's Spanish Cafe",
+        "category": "catering.cafe",
+        "address": "Sudder Street, Dharmatala, Kolkata - 700087, West Bengal, India",
+        "lat": 22.5580743,
+        "lon": 88.3541457,
+        "distance_from_center_km": 1.9
+      },
+      {
+        "name": "Curd Corner",
+        "category": "catering.cafe",
+        "address": "Sudder Street, Dharmatala, Kolkata - 700087, West Bengal, India",
+        "lat": 22.5581343,
+        "lon": 88.3530887,
+        "distance_from_center_km": 2.0
+      }
+    ],
+    "named_places": [
+      {
+        "query": "Victoria Memorial",
+        "found": true,
+        "name": "Victoria Memorial, 1, Hospital Road, Maidan, Kolkata - 700071, WB, India",
+        "lat": 22.5449558,
+        "lon": 88.3425545,
+        "distance_from_center_km": 3.8
+      }
+    ]
+  },
+  "itineraries": {
+    "with_context": {
+      "final_itinerary": {
+        "request_id": "b620e67d-eb52-4aa7-ae06-9e91e9f19173",
+        "destination": "Kolkata, WB, India",
+        "num_days": 1,
+        "itinerary": [
+          {
+            "day": 1,
+            "date": "2026-11-30",
+            "activities": [
+              {
+                "activity_id": "A1",
+                "name": "Flight Bengaluru to Kolkata",
+                "description": "Door‑to‑door flight from Bengaluru to Kolkata",
+                "location": "Bengaluru, KA, India to Kolkata, WB, India",
+                "start_time": "06:00",
+                "end_time": "11:09",
+                "duration_minutes": 309,
+                "category": "transport",
+                "origin": "Bengaluru, KA, India",
+                "destination": "Kolkata, WB, India",
+                "mode": "flight",
+                "satisfies_propositions": [],
+                "notes": "Other options: drive (1653 min). Flight duration is an estimate from routing API."
+              },
+              {
+                "activity_id": "A2",
+                "name": "Check‑in at hotel",
+                "description": "Arrive at hotel, drop luggage, freshen up",
+                "location": "Hotel, Kolkata, WB, India",
+                "start_time": "11:15",
+                "end_time": "11:45",
+                "duration_minutes": 30,
+                "category": "leisure",
+                "satisfies_propositions": [],
+                "notes": "Assumes a centrally located hotel near Victoria Memorial."
+              },
+              {
+                "activity_id": "A3",
+                "name": "Visit Victoria Memorial",
+                "description": "Explore the iconic marble monument and its gardens",
+                "location": "Victoria Memorial, 1, Hospital Road, Maidan, Kolkata - 700071, WB, India",
+                "start_time": "12:00",
+                "end_time": "13:30",
+                "duration_minutes": 90,
+                "category": "sightseeing",
+                "satisfies_propositions": [],
+                "notes": "Opening hours need checking."
+              },
+              {
+                "activity_id": "A4",
+                "name": "Walk to nearby park",
+                "description": "Short walk to College Square Park for a break",
+                "location": "College Square Park — Bow Bazar North, Kolkata, India",
+                "start_time": "13:30",
+                "end_time": "13:45",
+                "duration_minutes": 15,
+                "category": "transport",
+                "origin": "Victoria Memorial, Kolkata, WB, India",
+                "destination": "College Square Park, Kolkata, WB, India",
+                "mode": "walk",
+                "satisfies_propositions": [],
+                "notes": ""
+              },
+              {
+                "activity_id": "A5",
+                "name": "Lunch at Indian Coffee House",
+                "description": "Enjoy classic Kolkata fare",
+                "location": "Indian Coffee House — 15, Bankim Chatterjee Street, Bow Bazar North, Kolkata - 700073, West Bengal, India",
+                "start_time": "13:45",
+                "end_time": "14:30",
+                "duration_minutes": 45,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": ""
+              },
+              {
+                "activity_id": "A6",
+                "name": "Transport to Tiger Exhibit (needs checking)",
+                "description": "Travel to the location where tigers can be viewed (e.g., Alipore Zoological Garden)",
+                "location": "Alipore Zoological Garden, Kolkata, WB, India",
+                "start_time": "14:30",
+                "end_time": "15:00",
+                "duration_minutes": 30,
+                "category": "transport",
+                "origin": "Indian Coffee House, Kolkata, WB, India",
+                "destination": "Alipore Zoological Garden, Kolkata, WB, India",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Exact venue for tiger viewing not provided; needs verification."
+              },
+              {
+                "activity_id": "A7",
+                "name": "Visit Tiger Exhibit",
+                "description": "Observe Bengal tigers in the zoo",
+                "location": "Alipore Zoological Garden, Kolkata, WB, India",
+                "start_time": "15:00",
+                "end_time": "16:30",
+                "duration_minutes": 90,
+                "category": "wildlife",
+                "satisfies_propositions": [],
+                "notes": "Check opening hours and ticket availability."
+              },
+              {
+                "activity_id": "A8",
+                "name": "Transport to Marble Palace",
+                "description": "Taxi ride to Marble Palace museum",
+                "location": "Marble Palace — Muktaram Babu Street, Machua Bazar, Kolkata - 700007, West Bengal, India",
+                "start_time": "16:30",
+                "end_time": "16:45",
+                "duration_minutes": 15,
+                "category": "transport",
+                "origin": "Alipore Zoological Garden, Kolkata, WB, India",
+                "destination": "Marble Palace, Kolkata, WB, India",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": ""
+              },
+              {
+                "activity_id": "A9",
+                "name": "Visit Marble Palace",
+                "description": "Explore the historic mansion and its art collection",
+                "location": "Marble Palace — Muktaram Babu Street, Machua Bazar, Kolkata - 700007, West Bengal, India",
+                "start_time": "16:45",
+                "end_time": "17:45",
+                "duration_minutes": 60,
+                "category": "museum",
+                "satisfies_propositions": [],
+                "notes": "Opening hours need checking."
+              },
+              {
+                "activity_id": "A10",
+                "name": "Dinner at Pow Hing Express",
+                "description": "Enjoy Chinese‑Indian fusion dishes",
+                "location": "Pow Hing express — 35, Chittaranjan Avenue, Bowbazar, Kolkata - 700012, West Bengal, India",
+                "start_time": "18:00",
+                "end_time": "19:00",
+                "duration_minutes": 60,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": ""
+              },
+              {
+                "activity_id": "A11",
+                "name": "Return to hotel",
+                "description": "Taxi back to hotel for rest",
+                "location": "Hotel, Kolkata, WB, India",
+                "start_time": "19:00",
+                "end_time": "19:15",
+                "duration_minutes": 15,
+                "category": "transport",
+                "origin": "Pow Hing Express, Kolkata, WB, India",
+                "destination": "Hotel, Kolkata, WB, India",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": ""
+              }
+            ]
+          }
+        ],
+        "metadata": {
+          "iteration": 0,
+          "generated_at": "2026-11-30T11:49:56.904592+05:30",
+          "model_used": "openai/gpt-oss-120b",
+          "all_propositions_satisfied": false,
+          "generation_mode": "with_context"
+        },
+        "context": {
+          "provider": "geoapify",
+          "source": "Bangalore, India",
+          "destination": "Kolkata, India",
+          "travel": {
+            "provider": "geoapify",
+            "source": {
+              "query": "Bangalore, India",
+              "name": "Bengaluru, KA, India",
+              "lat": 12.9767936,
+              "lon": 77.590082,
+              "country_code": "in",
+              "result_type": "city"
+            },
+            "destination": {
+              "query": "Kolkata, India",
+              "name": "Kolkata, WB, India",
+              "lat": 22.5726459,
+              "lon": 88.3638953,
+              "country_code": "in",
+              "result_type": "city"
+            },
+            "straight_line_km": 1560.6,
+            "options": [
+              {
+                "mode": "flight",
+                "label": "flight (estimated)",
+                "distance_km": 1716.7,
+                "duration_minutes": 309,
+                "in_air_minutes": 129,
+                "source": "estimate",
+                "note": "Estimated from great-circle distance plus 180 min for airport procedures; check actual flight schedules."
+              },
+              {
+                "mode": "drive",
+                "label": "car / taxi",
+                "distance_km": 1973.5,
+                "duration_minutes": 1653,
+                "source": "geoapify"
+              }
+            ],
+            "recommended": {
+              "mode": "flight",
+              "label": "flight (estimated)",
+              "distance_km": 1716.7,
+              "duration_minutes": 309,
+              "in_air_minutes": 129,
+              "source": "estimate",
+              "note": "Estimated from great-circle distance plus 180 min for airport procedures; check actual flight schedules."
+            },
+            "unavailable_modes": [
+              {
+                "mode": "transit",
+                "reason": "Geoapify HTTP 400: {\"statusCode\":400,\"error\":\"Bad Request\",\"message\":\"Path distance exceeds the max distance limit\"}"
+              }
+            ]
+          },
+          "destination_location": {
+            "query": "Kolkata, India",
+            "name": "Kolkata, WB, India",
+            "lat": 22.5726459,
+            "lon": 88.3638953,
+            "country_code": "in",
+            "result_type": "city"
+          },
+          "places": [
+            {
+              "name": "House of Raja Subodh Chandra Basu Mallik",
+              "category": "tourism.sights",
+              "address": "Creek Row, Chandni Chowk, Kolkata - 700013, West Bengal, India",
+              "lat": 22.5632601,
+              "lon": 88.3604397,
+              "distance_from_center_km": 1.1
+            },
+            {
+              "name": "Colesworthy Grant Memorial",
+              "category": "tourism.sights",
+              "address": "BBD Bag North, B. B. D. Bagh, Kolkata - 700069, West Bengal, India",
+              "lat": 22.5732146,
+              "lon": 88.3499521,
+              "distance_from_center_km": 1.4
+            },
+            {
+              "name": "Job Charnock’s Mausoleum",
+              "category": "tourism.sights",
+              "address": "Hare Street, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+              "lat": 22.5706827,
+              "lon": 88.3460495,
+              "distance_from_center_km": 1.8
+            },
+            {
+              "name": "Shaheed Minar",
+              "category": "tourism.sights",
+              "address": "Dufferin Road, Esplanade, Kolkata - 700001, West Bengal, India",
+              "lat": 22.5628771,
+              "lon": 88.3492614,
+              "distance_from_center_km": 1.9
+            },
+            {
+              "name": "Frances Johnson’s Mausoleum",
+              "category": "tourism.sights",
+              "address": "Church Lane, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+              "lat": 22.5707385,
+              "lon": 88.3458818,
+              "distance_from_center_km": 1.9
+            },
+            {
+              "name": "The Black Hole Monument",
+              "category": "tourism.sights",
+              "address": "Church Lane, B. B. D. Bagh, Kolkata - 700062, West Bengal, India",
+              "lat": 22.5706565,
+              "lon": 88.3453418,
+              "distance_from_center_km": 1.9
+            },
+            {
+              "name": "Chinese Alms House",
+              "category": "tourism.attraction",
+              "address": "Khirode Vidya Binode Avanue, Central Avenue 2, Kolkata - 700073, West Bengal, India",
+              "lat": 22.5734827,
+              "lon": 88.3565139,
+              "distance_from_center_km": 0.8,
+              "website": "https://www.immersivetrails.com/stories/blog/glimpses-from-calcuttas-old-chinatown-the-oldest-chinatown-outside-southeast-asia"
+            },
+            {
+              "name": "Old Jewish Girls’ School",
+              "category": "tourism.attraction",
+              "address": "Pollock Street, Bara Bazar, Kolkata - 700073, West Bengal, India",
+              "lat": 22.5755026,
+              "lon": 88.3525943,
+              "distance_from_center_km": 1.2
+            },
+            {
+              "name": "Tagore's House",
+              "category": "tourism.attraction",
+              "address": "246D, Rabindra Sarani, Jorasanko North, Kolkata - 700007, West Bengal, India",
+              "lat": 22.5848714,
+              "lon": 88.3582411,
+              "distance_from_center_km": 1.5,
+              "website": "http://www.rbu.ac.in/museum"
+            },
+            {
+              "name": "Statue of Vladimir Lenin",
+              "category": "tourism.attraction",
+              "address": "Chowringhee Road, Esplanade, Kolkata - 700001, West Bengal, India",
+              "lat": 22.5651051,
+              "lon": 88.3510583,
+              "distance_from_center_km": 1.6
+            },
+            {
+              "name": "Black Hole of Calcutta",
+              "category": "tourism.attraction",
+              "address": "Netaji Subhash Road, B. B. D. Bagh, Kolkata - 700069, West Bengal, India",
+              "lat": 22.5733188,
+              "lon": 88.3479518,
+              "distance_from_center_km": 1.6
+            },
+            {
+              "name": "Marble Palace",
+              "category": "entertainment.museum",
+              "address": "Muktaram Babu Street, Machua Bazar, Kolkata - 700007, West Bengal, India",
+              "lat": 22.5821271,
+              "lon": 88.3602101,
+              "distance_from_center_km": 1.1
+            },
+            {
+              "name": "House of Pandit Ishwar Chandra Vidyasagar",
+              "category": "entertainment.museum",
+              "address": "Brindaban Mullick Lane, City College, Kolkata - 700006, West Bengal, India",
+              "lat": 22.5817327,
+              "lon": 88.371842,
+              "distance_from_center_km": 1.3
+            },
+            {
+              "name": "Raja Rammohun Roy Memorial Museum",
+              "category": "entertainment.museum",
+              "address": "Raja Rammohan Sarani, City College, Kolkata - 700006, West Bengal, India",
+              "lat": 22.5832127,
+              "lon": 88.3712475,
+              "distance_from_center_km": 1.4
+            },
+            {
+              "name": "Jorasanko Thakur Bari",
+              "category": "entertainment.museum",
+              "address": "Madan Chatterjee Lane, Machua Bazar North, Kolkata - 700007, West Bengal, India",
+              "lat": 22.5850026,
+              "lon": 88.3590491,
+              "distance_from_center_km": 1.5
+            },
+            {
+              "name": "Kolkata Police Museum",
+              "category": "entertainment.museum",
+              "address": "Acharya Prafulla Chandra Bose Road, Circular Canal, Kolkata - 700006, West Bengal, India",
+              "lat": 22.5827227,
+              "lon": 88.3738362,
+              "distance_from_center_km": 1.5
+            },
+            {
+              "name": "College Square Park",
+              "category": "leisure.park",
+              "address": "Bow Bazar North, Kolkata, India",
+              "lat": 22.5746533,
+              "lon": 88.3639048,
+              "distance_from_center_km": 0.2
+            },
+            {
+              "name": "Sradhananda Park",
+              "category": "leisure.park",
+              "address": "Baithakkhana, Kolkata, India",
+              "lat": 22.5723707,
+              "lon": 88.3672681,
+              "distance_from_center_km": 0.3
+            },
+            {
+              "name": "Lebutala Children's Park",
+              "category": "leisure.park",
+              "address": "Chandni Chowk East, Kolkata - 700009, West Bengal, India",
+              "lat": 22.5658527,
+              "lon": 88.3657974,
+              "distance_from_center_km": 0.8
+            },
+            {
+              "name": "Santosh Mitra Square",
+              "category": "leisure.park",
+              "address": "Chandni Chowk East, Kolkata, India",
+              "lat": 22.5658629,
+              "lon": 88.3655387,
+              "distance_from_center_km": 0.8
+            },
+            {
+              "name": "Indian Coffee House",
+              "category": "catering.restaurant",
+              "address": "15, Bankim Chatterjee Street, Bow Bazar North, Kolkata - 700073, West Bengal, India",
+              "lat": 22.576097,
+              "lon": 88.3638913,
+              "distance_from_center_km": 0.4
+            },
+            {
+              "name": "Sea Voi Eating House",
+              "category": "catering.restaurant",
+              "address": "Khirode Vidya Binode Avanue, Central Avenue 2, Kolkata - 700073, West Bengal, India",
+              "lat": 22.5736239,
+              "lon": 88.3563641,
+              "distance_from_center_km": 0.8
+            },
+            {
+              "name": "Pow Hing express",
+              "category": "catering.restaurant",
+              "address": "35, Chittaranjan Avenue, Bowbazar, Kolkata - 700012, West Bengal, India",
+              "lat": 22.5683231,
+              "lon": 88.3566461,
+              "distance_from_center_km": 0.9,
+              "opening_hours": "Mo-Su 12:30-23:00"
+            },
+            {
+              "name": "Shree Ram Dhaba",
+              "category": "catering.restaurant",
+              "address": "Mahatma Gandhi Road, Bara Bazar, Kolkata - 700007, West Bengal, India",
+              "lat": 22.5793315,
+              "lon": 88.3589352,
+              "distance_from_center_km": 0.9
+            },
+            {
+              "name": "IRCTC RESTAURANT CUM FOOD PLAZA (SEALDAH)",
+              "category": "catering.restaurant",
+              "address": "Bepin Behari Ganguly Street, Sealdah, Kolkata - 700009, West Bengal, India",
+              "lat": 22.5672276,
+              "lon": 88.3709187,
+              "distance_from_center_km": 0.9
+            },
+            {
+              "name": "Pow Hing",
+              "category": "catering.restaurant",
+              "address": "Sun Yat Sen Street, Central Avenue 2, Kolkata - 700012, West Bengal, India",
+              "lat": 22.5730445,
+              "lon": 88.3545662,
+              "distance_from_center_km": 1.0,
+              "website": "https://www.pouchong.com/"
+            },
+            {
+              "name": "Paramount Juices & Shakes",
+              "category": "catering.cafe",
+              "address": "Bankim Chatterjee Street, Bow Bazar North, Kolkata - 700073, West Bengal, India",
+              "lat": 22.5740334,
+              "lon": 88.3645532,
+              "distance_from_center_km": 0.2
+            },
+            {
+              "name": "Cafe Coffee Day",
+              "category": "catering.cafe",
+              "address": "Chittaranjan Avenue, Bowbazar, Kolkata - 700012, West Bengal, India",
+              "lat": 22.5682681,
+              "lon": 88.3565434,
+              "distance_from_center_km": 0.9
+            },
+            {
+              "name": "Nizam's",
+              "category": "catering.cafe",
+              "address": "22-23, Hogg St, Dharmatala, Kolkata - 700087, West Bengal, India",
+              "lat": 22.5621436,
+              "lon": 88.3535384,
+              "distance_from_center_km": 1.6
+            },
+            {
+              "name": "Barista",
+              "category": "catering.cafe",
+              "address": "Humayun Place, Dharmatala, Kolkata - 700087, West Bengal, India",
+              "lat": 22.5605463,
+              "lon": 88.3514908,
+              "distance_from_center_km": 1.9
+            },
+            {
+              "name": "Raj's Spanish Cafe",
+              "category": "catering.cafe",
+              "address": "Sudder Street, Dharmatala, Kolkata - 700087, West Bengal, India",
+              "lat": 22.5580743,
+              "lon": 88.3541457,
+              "distance_from_center_km": 1.9
+            },
+            {
+              "name": "Curd Corner",
+              "category": "catering.cafe",
+              "address": "Sudder Street, Dharmatala, Kolkata - 700087, West Bengal, India",
+              "lat": 22.5581343,
+              "lon": 88.3530887,
+              "distance_from_center_km": 2.0
+            }
+          ],
+          "named_places": [
+            {
+              "query": "Victoria Memorial",
+              "found": true,
+              "name": "Victoria Memorial, 1, Hospital Road, Maidan, Kolkata - 700071, WB, India",
+              "lat": 22.5449558,
+              "lon": 88.3425545,
+              "distance_from_center_km": 3.8
+            }
+          ]
+        }
+      },
+      "converged": false,
+      "iterations_used": 0,
+      "history": [],
+      "verification_status": "unavailable"
+    },
+    "without_context": {
+      "final_itinerary": {
+        "request_id": "eb112cf4-32c0-4ab5-ae96-1d9d3e881527",
+        "destination": "Kolkata, India",
+        "num_days": 1,
+        "itinerary": [
+          {
+            "day": 1,
+            "date": "2026-11-30",
+            "activities": [
+              {
+                "activity_id": "A1",
+                "name": "Flight Bangalore → Kolkata",
+                "description": "Direct flight from Kempegowda International Airport to Netaji Subhas Chandra Bose International Airport",
+                "location": "Kempegowda International Airport, Bangalore → Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "start_time": "05:00",
+                "end_time": "07:30",
+                "duration_minutes": 150,
+                "category": "transport",
+                "origin": "Kempegowda International Airport, Bangalore",
+                "destination": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "mode": "flight",
+                "satisfies_propositions": [],
+                "notes": "Estimated flight time ~2h30; check airline schedule."
+              },
+              {
+                "activity_id": "A2",
+                "name": "Airport to Hotel Transfer",
+                "description": "Taxi ride to city‑center hotel",
+                "location": "Netaji Subhas Chandra Bose International Airport, Kolkata → The Oberoi Grand, Kolkata",
+                "start_time": "07:30",
+                "end_time": "08:00",
+                "duration_minutes": 30,
+                "category": "transport",
+                "origin": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "destination": "The Oberoi Grand, 1, Jawahar Lal Nehru Road, Kolkata",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Traffic moderate in the morning."
+              },
+              {
+                "activity_id": "A3",
+                "name": "Breakfast at Hotel",
+                "description": "Continental breakfast at the hotel restaurant",
+                "location": "The Oberoi Grand, Kolkata",
+                "start_time": "08:15",
+                "end_time": "09:00",
+                "duration_minutes": 45,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": "Check buffet opening hours."
+              },
+              {
+                "activity_id": "A4",
+                "name": "Visit Victoria Memorial",
+                "description": "Explore the museum and gardens of the iconic Victoria Memorial",
+                "location": "Victoria Memorial, 1, Queens Way, Kolkata",
+                "start_time": "09:15",
+                "end_time": "10:45",
+                "duration_minutes": 90,
+                "category": "sightseeing",
+                "satisfies_propositions": [],
+                "notes": "Opening at 10:00; early entry may require pre‑booking."
+              },
+              {
+                "activity_id": "A5",
+                "name": "Travel to Alipore Zoo",
+                "description": "Taxi ride to the zoo",
+                "location": "Victoria Memorial, Kolkata → Alipore Zoological Gardens, Kolkata",
+                "start_time": "10:45",
+                "end_time": "11:15",
+                "duration_minutes": 30,
+                "category": "transport",
+                "origin": "Victoria Memorial, Kolkata",
+                "destination": "Alipore Zoological Gardens, Alipore, Kolkata",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Allow extra time for traffic."
+              },
+              {
+                "activity_id": "A6",
+                "name": "Tiger Viewing at Alipore Zoo",
+                "description": "Watch the Bengal tigers during the scheduled feeding/show at 10 am (adjusted to 11:30 for travel)",
+                "location": "Alipore Zoological Gardens, Kolkata",
+                "start_time": "11:30",
+                "end_time": "12:30",
+                "duration_minutes": 60,
+                "category": "wildlife",
+                "satisfies_propositions": [],
+                "notes": "Confirm tiger feeding schedule; may need ticket."
+              },
+              {
+                "activity_id": "A7",
+                "name": "Lunch",
+                "description": "Local Bengali cuisine at a nearby restaurant",
+                "location": "Alipore, Kolkata",
+                "start_time": "12:45",
+                "end_time": "13:30",
+                "duration_minutes": 45,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": "Try fish curry and mishti doi."
+              },
+              {
+                "activity_id": "A8",
+                "name": "Travel to Unicorn Café",
+                "description": "Taxi to a themed café rumored to have unicorn décor",
+                "location": "Alipore Zoological Gardens, Kolkata → Unicorn Café, Park Street, Kolkata",
+                "start_time": "13:30",
+                "end_time": "14:00",
+                "duration_minutes": 30,
+                "category": "transport",
+                "origin": "Alipore Zoological Gardens, Kolkata",
+                "destination": "Unicorn Café, 12, Park Street, Kolkata",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Venue not verified; check existence before visiting."
+              },
+              {
+                "activity_id": "A9",
+                "name": "Unicorn Café Visit",
+                "description": "Enjoy themed drinks and desserts",
+                "location": "Unicorn Café, Park Street, Kolkata",
+                "start_time": "14:00",
+                "end_time": "15:00",
+                "duration_minutes": 60,
+                "category": "leisure",
+                "satisfies_propositions": [],
+                "notes": "Confirm opening hours."
+              },
+              {
+                "activity_id": "A10",
+                "name": "Free Time / Shopping",
+                "description": "Explore Park Street shops or relax at the hotel",
+                "location": "Park Street, Kolkata",
+                "start_time": "15:00",
+                "end_time": "17:30",
+                "duration_minutes": 150,
+                "category": "leisure",
+                "satisfies_propositions": [],
+                "notes": "Optional activity."
+              },
+              {
+                "activity_id": "A11",
+                "name": "Dinner",
+                "description": "Dinner at hotel or nearby restaurant",
+                "location": "The Oberoi Grand, Kolkata",
+                "start_time": "18:00",
+                "end_time": "19:00",
+                "duration_minutes": 60,
+                "category": "meal",
+                "satisfies_propositions": [],
+                "notes": "Reserve table if needed."
+              },
+              {
+                "activity_id": "A12",
+                "name": "Hotel to Airport Transfer",
+                "description": "Taxi ride back to the airport for return flight",
+                "location": "The Oberoi Grand, Kolkata → Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "start_time": "19:30",
+                "end_time": "20:00",
+                "duration_minutes": 30,
+                "category": "transport",
+                "origin": "The Oberoi Grand, Kolkata",
+                "destination": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "mode": "taxi",
+                "satisfies_propositions": [],
+                "notes": "Allow buffer for security."
+              },
+              {
+                "activity_id": "A13",
+                "name": "Return Flight Kolkata → Bangalore",
+                "description": "Direct flight back to Bangalore",
+                "location": "Netaji Subhas Chandra Bose International Airport, Kolkata → Kempegowda International Airport, Bangalore",
+                "start_time": "20:30",
+                "end_time": "23:00",
+                "duration_minutes": 150,
+                "category": "transport",
+                "origin": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+                "destination": "Kempegowda International Airport, Bangalore",
+                "mode": "flight",
+                "satisfies_propositions": [],
+                "notes": "Check airline schedule; possible night arrival."
+              }
+            ]
+          }
+        ],
+        "metadata": {
+          "iteration": 0,
+          "generated_at": "2026-11-30T11:50:28.243416+05:30",
+          "model_used": "openai/gpt-oss-120b",
+          "all_propositions_satisfied": false,
+          "generation_mode": "without_context"
+        }
+      },
+      "converged": false,
+      "iterations_used": 0,
+      "history": [],
+      "verification_status": "unavailable"
+    }
+  }
+}

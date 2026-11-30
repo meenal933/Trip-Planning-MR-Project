@@ -1,0 +1,164 @@
+{
+    "itinerary_variant": "with_context",
+    "user_constraint_verification": {
+        "verification_status": "violated",
+        "total_propositions": 6,
+        "satisfied": 3,
+        "violated": 3,
+        "errors": 0,
+        "propositions": [
+            {
+                "proposition_id": "P1",
+                "type": "must_visit",
+                "status": "satisfied",
+                "checks": [
+                    {
+                        "activity": "mysore palace",
+                        "found": true,
+                        "matched_activities": [
+                            "Walk to Mysore Palace",
+                            "Visit Mysore Palace"
+                        ],
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P2",
+                "type": "time_window",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity_id": "A2",
+                        "activity_name": "Walk to Mysore Palace",
+                        "start_time": "08:40",
+                        "end_time": "08:50",
+                        "satisfied": false
+                    },
+                    {
+                        "activity_id": "A3",
+                        "activity_name": "Visit Mysore Palace",
+                        "start_time": "09:00",
+                        "end_time": "12:00",
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P3",
+                "type": "activity_duration",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity_id": "A2",
+                        "activity_name": "Walk to Mysore Palace",
+                        "actual_duration": 10,
+                        "min_duration": 180,
+                        "max_duration": null,
+                        "satisfied": false
+                    },
+                    {
+                        "activity_id": "A3",
+                        "activity_name": "Visit Mysore Palace",
+                        "actual_duration": 180,
+                        "min_duration": 180,
+                        "max_duration": null,
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P4",
+                "type": "must_visit",
+                "status": "satisfied",
+                "checks": [
+                    {
+                        "activity": "mysore zoo",
+                        "found": true,
+                        "matched_activities": [
+                            "Walk to Mysore Zoo",
+                            "Visit Mysore Zoo"
+                        ],
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P5",
+                "type": "time_window",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity_id": "A4",
+                        "activity_name": "Walk to Mysore Zoo",
+                        "start_time": "12:05",
+                        "end_time": "12:15",
+                        "satisfied": false
+                    },
+                    {
+                        "activity_id": "A5",
+                        "activity_name": "Visit Mysore Zoo",
+                        "start_time": "12:20",
+                        "end_time": "15:20",
+                        "satisfied": false
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P6",
+                "type": "ordering",
+                "status": "satisfied",
+                "checks": [
+                    {
+                        "subject_activity": "A2",
+                        "object_activity": "A4",
+                        "satisfied": true
+                    },
+                    {
+                        "subject_activity": "A2",
+                        "object_activity": "A5",
+                        "satisfied": true
+                    },
+                    {
+                        "subject_activity": "A3",
+                        "object_activity": "A4",
+                        "satisfied": true
+                    },
+                    {
+                        "subject_activity": "A3",
+                        "object_activity": "A5",
+                        "satisfied": true
+                    }
+                ]
+            }
+        ]
+    },
+    "real_world_verification": {
+        "opening_hours": {
+            "summary": {
+                "total_checked": 3,
+                "satisfied": 0,
+                "violations": 0,
+                "unknown": 3
+            },
+            "details": [
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                }
+            ]
+        }
+    },
+    "overall_real_world_status": "partially_verified"
+}

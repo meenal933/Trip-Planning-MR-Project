@@ -1,0 +1,117 @@
+{
+    "itinerary_variant": "with_context",
+    "user_constraint_verification": {
+        "verification_status": "verification_incomplete",
+        "total_propositions": 5,
+        "satisfied": 1,
+        "violated": 2,
+        "errors": 2,
+        "propositions": [
+            {
+                "proposition_id": "P1",
+                "type": "must_visit",
+                "status": "satisfied",
+                "checks": [
+                    {
+                        "activity": "Victoria Memorial",
+                        "found": true,
+                        "matched_activities": [
+                            "Visit Victoria Memorial"
+                        ],
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P2",
+                "type": "must_visit",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity": "tigers",
+                        "found": false,
+                        "matched_activities": [],
+                        "satisfied": false
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P3",
+                "type": "must_visit",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity": "unicorns",
+                        "found": false,
+                        "matched_activities": [],
+                        "satisfied": false
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P4",
+                "type": "ordering",
+                "status": "error",
+                "reason": "No matching activities found."
+            },
+            {
+                "proposition_id": "P5",
+                "type": "time_window",
+                "status": "error",
+                "reason": "No matching activities found."
+            }
+        ]
+    },
+    "real_world_verification": {
+        "opening_hours": {
+            "summary": {
+                "total_checked": 6,
+                "satisfied": 2,
+                "violations": 1,
+                "unknown": 3
+            },
+            "details": [
+                {
+                    "status": "satisfied",
+                    "satisfied": true,
+                    "reason": "Activity falls within opening hours.",
+                    "activity_name": "Check‑in at hotel",
+                    "place_name": "Roland Hotel",
+                    "opening_hours": "24/7"
+                },
+                {
+                    "status": "violation",
+                    "satisfied": false,
+                    "reason": "Place is closed at 2026-11-30 12:00",
+                    "activity_name": "Visit Victoria Memorial",
+                    "place_name": "ভিক্টোরিয়া মেমোরিয়াল হল",
+                    "opening_hours": "Tu-Fr 10:00-18:00, Sa-Su 10:00-20:00, PH closed"
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "satisfied",
+                    "satisfied": true,
+                    "reason": "Activity falls within opening hours.",
+                    "activity_name": "Dinner at Pow Hing Express",
+                    "place_name": "Pow Hing express",
+                    "opening_hours": "Mo-Su 12:30-23:00"
+                }
+            ]
+        }
+    },
+    "overall_real_world_status": "violations_found"
+}

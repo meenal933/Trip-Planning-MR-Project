@@ -1,0 +1,289 @@
+{
+  "final_itinerary": {
+    "request_id": "bb624562-a750-450f-b691-a5d58e11267a",
+    "destination": "Paris, France",
+    "num_days": 3,
+    "itinerary": [
+      {
+        "day": 1,
+        "date": "2026-11-20",
+        "activities": [
+          {
+            "activity_id": "A1",
+            "name": "Breakfast at Hotel",
+            "description": "Buffet breakfast at your hotel to start the day.",
+            "location": "Hotel Le Marais, 12 Rue de Rivoli, 75004 Paris",
+            "start_time": "08:00",
+            "end_time": "09:00",
+            "duration_minutes": 60,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Check hotel breakfast hours; typical service 07:30\u201110:30."
+          },
+          {
+            "activity_id": "A2",
+            "name": "Metro to Eiffel Tower",
+            "description": "Take Metro Line 1 from H\u00f4tel de Ville to Charles de Gaulle \u2013 \u00c9toile, then transfer to RER C to Champ de Mars - Tour Eiffel.",
+            "location": "Metro stations, Paris",
+            "start_time": "09:15",
+            "end_time": "09:45",
+            "duration_minutes": 30,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Travel time is an estimate; verify real\u2011time schedule on the day."
+          },
+          {
+            "activity_id": "A3",
+            "name": "Eiffel Tower Visit",
+            "description": "Explore the Eiffel Tower, including the 2nd floor observation deck.",
+            "location": "Champ de Mars, 5 Avenue Anatole France, 75007 Paris",
+            "start_time": "10:00",
+            "end_time": "12:30",
+            "duration_minutes": 150,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Ticket purchase and opening hours need confirmation; typical hours 09:30\u201123:45."
+          },
+          {
+            "activity_id": "A4",
+            "name": "Lunch near Eiffel Tower",
+            "description": "Relax for lunch at a nearby caf\u00e9 offering French cuisine.",
+            "location": "Caf\u00e9 de l'Homme, 17 Place du Trocad\u00e9ro, 75116 Paris",
+            "start_time": "12:45",
+            "end_time": "13:45",
+            "duration_minutes": 60,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Reserve a table; ensure lunch falls between 12:00\u201114:00 as requested."
+          },
+          {
+            "activity_id": "A5",
+            "name": "Seine River Cruise",
+            "description": "Scenic cruise on the Seine with commentary on Paris landmarks.",
+            "location": "Port de la Bourdonnais, 75007 Paris",
+            "start_time": "14:30",
+            "end_time": "15:30",
+            "duration_minutes": 60,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Check cruise departure times; tickets often sold on the day."
+          },
+          {
+            "activity_id": "A6",
+            "name": "Return to Hotel",
+            "description": "Metro ride back to the hotel for a short rest.",
+            "location": "Metro stations, Paris",
+            "start_time": "16:00",
+            "end_time": "16:30",
+            "duration_minutes": 30,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Allow buffer for possible delays."
+          },
+          {
+            "activity_id": "A7",
+            "name": "Dinner at Bistro",
+            "description": "Enjoy dinner at a classic Parisian bistro.",
+            "location": "Le Petit Cler, 29 Rue Cler, 75007 Paris",
+            "start_time": "19:00",
+            "end_time": "20:30",
+            "duration_minutes": 90,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Consider reservation; typical dinner service 19:00\u201122:00."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "date": "2026-11-21",
+        "activities": [
+          {
+            "activity_id": "A8",
+            "name": "Breakfast at Hotel",
+            "description": "Continental breakfast to fuel the day.",
+            "location": "Hotel Le Marais, 12 Rue de Rivoli, 75004 Paris",
+            "start_time": "08:00",
+            "end_time": "09:00",
+            "duration_minutes": 60,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Same note as Day\u202f1."
+          },
+          {
+            "activity_id": "A9",
+            "name": "Metro to Louvre Museum",
+            "description": "Take Metro Line 1 to Palais Royal \u2013 Mus\u00e9e du Louvre.",
+            "location": "Metro stations, Paris",
+            "start_time": "09:15",
+            "end_time": "09:45",
+            "duration_minutes": 30,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Check for any service interruptions."
+          },
+          {
+            "activity_id": "A10",
+            "name": "Louvre Museum \u2013 Morning Session",
+            "description": "Visit the Denon wing, see the Mona Lisa and other masterpieces.",
+            "location": "Louvre Museum, Rue de Rivoli, 75001 Paris",
+            "start_time": "10:00",
+            "end_time": "12:30",
+            "duration_minutes": 150,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Tickets and opening hours (usually 09:00\u201118:00, closed Tuesdays) need verification."
+          },
+          {
+            "activity_id": "A11",
+            "name": "Lunch at Louvre Caf\u00e9",
+            "description": "Light lunch inside the museum caf\u00e9.",
+            "location": "Caf\u00e9 Richelieu, Louvre Museum",
+            "start_time": "12:35",
+            "end_time": "13:20",
+            "duration_minutes": 45,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Ensures lunch falls within 12:00\u201114:00 window."
+          },
+          {
+            "activity_id": "A12",
+            "name": "Louvre Museum \u2013 Afternoon Session",
+            "description": "Continue exploring the Sully and Richelieu wings.",
+            "location": "Louvre Museum, Rue de Rivoli, 75001 Paris",
+            "start_time": "13:30",
+            "end_time": "15:00",
+            "duration_minutes": 90,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Allow extra time for popular galleries."
+          },
+          {
+            "activity_id": "A13",
+            "name": "Metro to Montmartre",
+            "description": "Travel to Montmartre via Metro Line 12 to Abbesses.",
+            "location": "Metro stations, Paris",
+            "start_time": "15:30",
+            "end_time": "16:00",
+            "duration_minutes": 30,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Check for any line maintenance."
+          },
+          {
+            "activity_id": "A14",
+            "name": "Explore Montmartre",
+            "description": "Stroll through Place du Tertre, visit Sacr\u00e9\u2011C\u0153ur Basilica, enjoy city views.",
+            "location": "Montmartre, 75018 Paris",
+            "start_time": "16:00",
+            "end_time": "18:00",
+            "duration_minutes": 120,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Sacr\u00e9\u2011C\u0153ur typically open 06:00\u201122:30; verify."
+          },
+          {
+            "activity_id": "A15",
+            "name": "Dinner in Montmartre",
+            "description": "Dinner at a local restaurant with French cuisine.",
+            "location": "Le Consulat, 18 Rue Norvins, 75018 Paris",
+            "start_time": "19:00",
+            "end_time": "20:30",
+            "duration_minutes": 90,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Reservations recommended."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "date": "2026-11-22",
+        "activities": [
+          {
+            "activity_id": "A16",
+            "name": "Breakfast at Hotel",
+            "description": "Final breakfast before departure.",
+            "location": "Hotel Le Marais, 12 Rue de Rivoli, 75004 Paris",
+            "start_time": "08:00",
+            "end_time": "09:00",
+            "duration_minutes": 60,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Same note as previous days."
+          },
+          {
+            "activity_id": "A17",
+            "name": "Metro to Mus\u00e9e d'Orsay",
+            "description": "Take Metro Line 1 to Mus\u00e9e d'Orsay station.",
+            "location": "Metro stations, Paris",
+            "start_time": "09:15",
+            "end_time": "09:45",
+            "duration_minutes": 30,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Check for any service alerts."
+          },
+          {
+            "activity_id": "A18",
+            "name": "Mus\u00e9e d'Orsay Visit",
+            "description": "Explore Impressionist collections housed in the former railway station.",
+            "location": "Mus\u00e9e d'Orsay, 1 Rue de la L\u00e9gion d'Honneur, 75007 Paris",
+            "start_time": "10:00",
+            "end_time": "12:00",
+            "duration_minutes": 120,
+            "category": "sightseeing",
+            "satisfies_propositions": [],
+            "notes": "Opening hours usually 09:30\u201118:00; verify ticket availability."
+          },
+          {
+            "activity_id": "A19",
+            "name": "Lunch near Mus\u00e9e d'Orsay",
+            "description": "Casual lunch at the museum's restaurant or nearby bistro.",
+            "location": "Restaurant du Mus\u00e9e d'Orsay, Mus\u00e9e d'Orsay",
+            "start_time": "12:15",
+            "end_time": "13:15",
+            "duration_minutes": 60,
+            "category": "food",
+            "satisfies_propositions": [],
+            "notes": "Ensures lunch within 12:00\u201114:00 window."
+          },
+          {
+            "activity_id": "A20",
+            "name": "Transfer to Airport/Departure",
+            "description": "Metro and RER ride to Charles de Gaulle Airport (or other departure point).",
+            "location": "Metro/RER stations, Paris",
+            "start_time": "13:30",
+            "end_time": "14:30",
+            "duration_minutes": 60,
+            "category": "transport",
+            "satisfies_propositions": [],
+            "notes": "Allow extra time for security; check train schedules."
+          },
+          {
+            "activity_id": "A21",
+            "name": "Check\u2011out and Airport Arrival",
+            "description": "Finalize hotel check\u2011out and arrive at the airport for departure.",
+            "location": "Charles de Gaulle Airport, 95700 Roissy-en-France",
+            "start_time": "14:45",
+            "end_time": "15:15",
+            "duration_minutes": 30,
+            "category": "other",
+            "satisfies_propositions": [],
+            "notes": "Confirm airline check\u2011in deadlines."
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "iteration": 0,
+      "generated_at": "2026-11-20T15:31:28.909682+05:30",
+      "model_used": "openai/gpt-oss-120b",
+      "all_propositions_satisfied": false
+    }
+  },
+  "converged": false,
+  "iterations_used": 0,
+  "history": [],
+  "verification_status": "unavailable"
+}
